@@ -8,4 +8,4 @@ resources:
 # (ghcr.io/jamespark89/home-stock:sha-<first 7 of the commit>).
 images:
   - name: ghcr.io/jamespark89/home-stock
-    newTag: sha-b15dcd3
+    newTag: sha-51d6b60
